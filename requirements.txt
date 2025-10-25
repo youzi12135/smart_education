@@ -1,0 +1,137 @@
+# AI教育平台依赖清单
+# Python 3.10 - 3.12 兼容
+# 更新日期: 2025-10-25
+# 使用最新稳定版本
+# 已验证 Python 3.12 兼容性
+
+# ========== Web框架 ==========
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+
+# ========== 数据库 ==========
+# MySQL
+pymysql
+sqlalchemy
+mysqlclient  # 可选，性能更好，Windows可能需要单独安装
+
+# Neo4j
+neo4j
+neo4j-graphrag
+
+# Chroma向量数据库
+chromadb
+
+# Redis（可选，用于缓存）
+redis
+
+# ========== 数据处理 ==========
+pandas
+numpy
+datasets
+
+# ========== NLP与机器学习 ==========
+# Transformers（BERT模型）
+transformers
+tokenizers
+
+# HuggingFace工具
+accelerate
+evaluate
+seqeval
+
+# 向量嵌入模型
+sentence-transformers
+
+# ========== LangChain生态 ==========
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-huggingface
+langchain-neo4j
+
+# ========== OpenAI API ==========
+openai
+
+# ========== 工具库 ==========
+# HTTP请求
+requests
+httpx
+
+# 日志
+loguru
+
+# 配置管理
+pyyaml
+
+# JSON处理
+orjson
+
+# 正则表达式增强
+regex
+
+# ========== 测试 ==========
+pytest
+pytest-asyncio
+pytest-cov
+pytest-mock
+
+# ========== 代码质量 ==========
+# 代码格式化
+black
+isort
+
+# 类型检查
+mypy
+
+# Lint工具
+flake8
+pylint
+
+# ========== 其他工具 ==========
+# 进度条
+tqdm
+
+# 时间处理
+python-dateutil
+
+# 数据可视化（可选）
+matplotlib
+seaborn
+
+# Jupyter（可选，用于数据探索）
+jupyter
+notebook
+
+# ========== 部署相关 ==========
+# 进程管理
+gunicorn
+
+# 环境变量
+python-decouple
+
+# ========== 数据集下载（可选） ==========
+# Kaggle CLI
+kaggle
+
+# ========== 安全 ==========
+# 密码加密
+passlib[bcrypt]
+pyjwt[crypto]
+cryptography
+
+# ========== 性能优化 ==========
+# 内存缓存
+cachetools
+
+# 异步支持
+aiofiles
+# 注意: asyncio 是 Python 内置模块，无需安装
+
+# ========== Label Studio（可选，用于数据标注） ==========
+# label-studio
+# label-studio-sdk
+
